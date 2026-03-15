@@ -27,10 +27,10 @@
 
 ```bash
 # Запустить сервисы
-docker-compose up -d
+docker compose up -d
 
 # Применить миграции
-docker-compose exec app alembic upgrade head
+docker compose exec app alembic upgrade head
 
 # API доступно по адресу http://localhost:8000
 # Swagger-документация: http://localhost:8000/docs
